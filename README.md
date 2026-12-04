@@ -1,3 +1,11 @@
+<img width="1892" height="816" alt="Screenshot 2026-12-04 165711" src="https://github.com/user-attachments/assets/3345692e-3be3-4795-a13a-25e15898e1ea" />
+<img width="1867" height="916" alt="Screenshot 2026-12-04 160142" src="https://github.com/user-attachments/assets/6337c4a7-950c-4709-bf72-695711d5363e" />
+<img width="1886" height="896" alt="Screenshot 2026-12-04 153559" src="https://github.com/user-attachments/assets/89425d98-4001-43b1-806a-6d46df85903f" />
+<img width="1892" height="911" alt="Screenshot 2026-12-04 153047" src="https://github.com/user-attachments/assets/ed3245af-d3c2-4c9b-a1b5-417dbd2f64d7" />
+<img width="1900" height="911" alt="Screenshot 2026-12-04 055156" src="https://github.com/user-attachments/assets/748e6a59-1fa5-4e9f-b57b-07a92a5232bf" />
+<img width="1898" height="872" alt="Screenshot 2026-12-03 233239" src="https://github.com/user-attachments/assets/bbc054d4-0e8e-49d1-98f7-97647d3a1ae1" />
+<img width="1891" height="1015" alt="Screenshot 2026-12-03 194017" src="https://github.com/user-attachments/assets/75c5fe81-7df7-433d-be9e-86c3af14a9f3" />
+<img width="1887" height="853" alt="Screenshot 2026-12-03 191012" src="https://github.com/user-attachments/assets/50c7b931-5156-4747-83dd-896344b4af5e" />
 TP 4 - Du CSPM au CWPP : protéger un stockage infonuagique
 Cours : 420-E05-UC - Veille technologique en cybersécurité  
 Étudiant : Mohamed Baba Nabe  
